@@ -46,6 +46,7 @@ The project implements the following personalized business rules:
 - A fixed service charge of PKR 280 is added to the booking.
 - Maximum quantity is limited to 11 or the available course capacity, whichever is smaller.
 - The budget checker compares the grand total with the user's entered budget.
+- Users must be between 16 and 100 years old to register.
 
 ## 5. JavaScript Concepts
 

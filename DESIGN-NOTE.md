@@ -16,6 +16,7 @@ Users can browse courses, search and filter courses, select multiple courses, ad
 - A 14% discount is applied when at least three distinct courses are selected.
 - A service charge of PKR 280 is added to the quotation.
 - Maximum quantity is 11 or the available course capacity, whichever is smaller.
+- Users must be between 16 and 100 years old to register.
 
 ## 4. Basic Planner Sketch
 

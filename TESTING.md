@@ -20,6 +20,8 @@
 | 14 | Select a past registration date | Past date is rejected | Past date was blocked | Pass |
 | 15 | Validate HTML files | No HTML errors or warnings | No errors or warnings found | Pass |
 | 16 | Test responsive layouts | Pages fit different screen sizes | Mobile, tablet, and desktop layouts worked | Pass |
+| 17 | Register with age 15 | Registration is rejected | Age validation message displayed | Pass |
+| 18 | Register with age 16 | Registration is accepted | Registration submitted successfully | Pass |
 
 ## Manual Quotation Calculations
 
