@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Academy - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Training Academy</h1>
+        <p>Build Your Skills. Shape Your Future.</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Booking Planner</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Our Academy</h2>
+            <p>
+                Training Academy provides practical courses to help
+                students develop programming, design and business skills.
+                Explore our courses and plan your learning budget.
+            </p>
+
+            <a href="planner.html">Explore Courses</a>
+        </section>
+
+        <section>
+            <h2>Our Course Categories</h2>
+            <ul>
+                <li>Programming</li>
+                <li>Design</li>
+                <li>Business</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Course Price Summary</h2>
+
+            <p>Total Available Courses:
+                <span id="total-courses">0</span>
+            </p>
+
+            <p>Lowest Course Price: PKR
+                <span id="lowest-price">0</span>
+            </p>
+
+            <p>Highest Course Price: PKR
+                <span id="highest-price">0</span>
+            </p>
+
+            <p>Average Course Price: PKR
+                <span id="average-price">0</span>
+            </p>
+        </section>
+
+        <section>
+            <h2>Start Planning Today</h2>
+            <p>Choose your courses and check your budget.</p>
+            <a href="planner.html">Open Booking Planner</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Training Academy - All Rights Reserved</p>
+    </footer>
+
+    <script src="data.js"></script>
+
+    <script>
+        // Automatically calculate course price summary
+
+        let totalCourses = courses.length;
+        let lowestPrice = courses[0].price;
+        let highestPrice = courses[0].price;
+        let totalPrice = 0;
+
+        for (let i = 0; i < courses.length; i++) {
+            totalPrice += courses[i].price;
+
+            if (courses[i].price < lowestPrice) {
+                lowestPrice = courses[i].price;
+            }
+
+            if (courses[i].price > highestPrice) {
+                highestPrice = courses[i].price;
+            }
+        }
+
+        let averagePrice = Math.round(totalPrice / totalCourses);
+
+        document.getElementById("total-courses").textContent = totalCourses;
+        document.getElementById("lowest-price").textContent =
+            lowestPrice.toLocaleString();
+        document.getElementById("highest-price").textContent =
+            highestPrice.toLocaleString();
+        document.getElementById("average-price").textContent =
+            averagePrice.toLocaleString();
+    </script>
+
+</body>
+</html>

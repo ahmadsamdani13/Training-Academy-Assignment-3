@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Academy - Booking Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Training Academy</h1>
+        <p>Interactive Booking and Budget Planner</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Booking Planner</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Choose Your Courses</h2>
+        <p>Select courses and prepare your quotation.</p>
+
+        <section>
+            <h3>Search and Filter</h3>
+
+            <input type="text" id="search-input"
+                placeholder="Search courses...">
+
+            <select id="category-filter">
+                <option value="All">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Business">Business</option>
+            </select>
+        </section>
+
+        <section>
+            <h3>Available Courses</h3>
+            <div id="course-list"></div>
+        </section>
+
+        <section>
+            <h3>Your Selected Courses</h3>
+            <div id="selected-courses">
+                No courses selected yet.
+            </div>
+        </section>
+
+        <section>
+            <h3>Your Quotation</h3>
+
+            <p>Subtotal: PKR <span id="subtotal">0</span></p>
+            <p>Discount: PKR <span id="discount">0</span></p>
+            <p>Service Charge: PKR <span id="service-charge">0</span></p>
+            <h3>Grand Total: PKR <span id="grand-total">0</span></h3>
+        </section>
+
+        <section>
+            <h3>Budget Check</h3>
+
+            <input type="number" id="budget-input"
+                placeholder="Enter your budget">
+
+            <button id="budget-check">Check Budget</button>
+
+            <p id="budget-message"></p>
+        </section>
+
+        <button id="continue-registration">
+            Continue to Registration
+        </button>
+    </main>
+
+    <footer>
+        <p>Training Academy - All Rights Reserved</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="planner.js"></script>
+
+</body>
+</html>

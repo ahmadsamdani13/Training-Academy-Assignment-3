@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Academy - Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Training Academy</h1>
+        <p>Course Registration Form</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Booking Planner</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Request Course Registration</h2>
+        <p>Fill in your details to submit your registration request.</p>
+
+        <form id="registration-form">
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                placeholder="Enter your full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                placeholder="Enter password" required minlength="6">
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age"
+                min="16" max="100" required>
+
+            <label for="date">Preferred Start Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="course">Choose Your Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="Python Programming">Python Programming</option>
+                <option value="Web Development">Web Development</option>
+                <option value="C++ Programming">C++ Programming</option>
+                <option value="Graphic Designing">Graphic Designing</option>
+                <option value="UI/UX Designing">UI/UX Designing</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Freelancing Skills">Freelancing Skills</option>
+                <option value="SEO Training">SEO Training</option>
+            </select>
+
+            <fieldset>
+                <legend>Study Mode:</legend>
+
+                <label>
+                    <input type="radio" name="study_mode"
+                        value="Online" required>
+                    Online
+                </label>
+
+                <label>
+                    <input type="radio" name="study_mode"
+                        value="On Campus">
+                    On Campus
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Interests:</legend>
+
+                <label>
+                    <input type="checkbox" name="interests" value="Web">
+                    Web Development
+                </label>
+
+                <label>
+                    <input type="checkbox" name="interests" value="Python">
+                    Python
+                </label>
+
+                <label>
+                    <input type="checkbox" name="interests" value="OS">
+                    Operating Systems
+                </label>
+            </fieldset>
+
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments"
+                rows="4" placeholder="Write your comments here..."></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+
+        <div id="form-message" aria-live="polite"></div>
+
+    </main>
+
+    <footer>
+        <p>Training Academy - All Rights Reserved</p>
+    </footer>
+
+    <script src="registration.js"></script>
+
+</body>
+</html>
